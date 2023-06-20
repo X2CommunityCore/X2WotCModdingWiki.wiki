@@ -2,7 +2,7 @@
 
 ### Playing With Mods
 * [XCOM 2 Releases](https://github.com/X2CommunityCore/X2WotCModdingWiki/wiki/XCOM-2-Releases)
-* [How to Download Mods](https://www.reddit.com/r/xcom2mods/wiki/index/download_mods)
+* [How to Download Mods](https://github.com/X2CommunityCore/X2WotCModdingWiki/wiki/How-to-Download-Mods)
 * [Mod Launchers](https://www.reddit.com/r/xcom2mods/wiki/index/starting_the_game)
 * [Mod Troubleshooting](https://www.reddit.com/r/xcom2mods/wiki/mod_troubleshooting)
 * [List of Problematic Mods](https://www.reddit.com/r/xcom2mods/wiki/index/problematic_mods)
