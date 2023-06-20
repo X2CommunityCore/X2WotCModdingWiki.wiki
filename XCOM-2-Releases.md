@@ -11,34 +11,34 @@ How can you install mods.
 **Manual** means you have to download the mods yourself, and place them in the game's directory.
 
 ## Alternative Mod Launcher
-[AML](https://github.com/X2CommunityCore/xcom2-launcher/wiki) support is important, as it's way better than the official 2K Launcher.
+[**AML**](https://github.com/X2CommunityCore/xcom2-launcher/wiki) support is important, as it's way better than the official 2K Launcher.
 
 # [Steam Release](https://store.steampowered.com/app/268500/XCOM_2/) - BEST RELEASE
 Best release overall, since it's the easiest to use mods with, including one-click installation from [Steam Workshop](https://steamcommunity.com/app/268500/workshop/) and automatic mod updates.
 
-Mod support: official, works with all mods.
+**Mod support:** official, works with all mods.
 
-Mod installation: automatic or manual.
+**Mod installation:** automatic or manual.
 
-Alternative Mod Launcher: fully supported.
+**Alternative Mod Launcher:** fully supported.
 
 # GOG Release
 Second best option. Works with all mods, but they must be installed manually.
 
-Mod support: unofficial, works with all mods.
+**Mod support:** unofficial, works with all mods.
 
-Mod installation: manual.
+**Mod installation:** manual.
 
-Alternative Mod Launcher: supported, but [no-steam workaround](https://github.com/X2CommunityCore/xcom2-launcher/wiki/FAQ#is-there-a-way-to-use-aml-without-steam) is required.
+**Alternative Mod Launcher:** supported, but [**no-steam workaround**](https://github.com/X2CommunityCore/xcom2-launcher/wiki/FAQ#is-there-a-way-to-use-aml-without-steam) is required.
 
 # Epic Games Store Release
 The worst release by far. Not only it does not support a lot of mods, it also does not work with AML, and even using launch arguments (to enable console, for example) is a [huge hassle](https://www.reddit.com/r/Xcom/comments/ufxzi5/enabling_cheats_on_xcom_2_with_the_epic_games/i6xwjek/).
 
-Mod support: unofficial, does not work with Highlander, Long War 2, or any other mods that requires them. Supposedly does not work with mods that contain cooked textures.
+**Mod support:** unofficial, does not work with Highlander, Long War 2, or any other mods that requires them. Supposedly does not work with mods that contain cooked textures.
 
-Mod installation: manual.
+**Mod installation:** manual.
 
-Alternative Mod Launcher: not supported.
+**Alternative Mod Launcher:** not supported.
 
 # SteamDeck
 Seems to support AML and modding, follow [these instructions](https://www.reddit.com/r/LWotC/comments/ugmewz/getting_lwotc_working_on_the_steamdeck/).
